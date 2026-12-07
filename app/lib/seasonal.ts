@@ -19,10 +19,10 @@ export type Season = {
  */
 export const SEASONS: Season[] = [
   {
-    id: 'thanksgiving',
-    start: '2026-11-01T00:00:00-07:00',
-    end: '2026-12-01T00:00:00-08:00',
-    logo: '/logo-thanksgiving.webp',
+    id: 'christmas',
+    start: '2026-12-01T00:00:00-08:00',
+    end: '2027-01-02T00:00:00-08:00',
+    logo: '/logo-christmas.jpg',
   },
 ];
 

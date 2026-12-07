@@ -228,7 +228,7 @@ function SiteFooter() {
 }
 
 const SEASON_RIBBON: Record<string, string> = {
-  thanksgiving: 'HAPPY THANKSGIVING · GIVING THANKS FOR EVERY PACK',
+  christmas: 'MERRY CHRISTMAS · HAPPY HOLIDAYS FROM DIAMOND PACKS',
 };
 
 function SeasonRibbon() {
